@@ -17,7 +17,7 @@ To keep the report clear and readable, content is organized across six dedicated
 
 ## Team Introduction
 
-* **Group Structure:** 2 Members (1 Confirmed, 1 Upcoming)
+* **Group Structure:** 2 Members 
 * **Assigned Language & Framework:** C# Web — Blazor (on ASP.NET Core)
 
 | Field | Member 1 | Member 2 |
