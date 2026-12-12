@@ -24,6 +24,6 @@ To keep the report clear and readable, content is organized across six dedicated
 | :--- | :--- | :--- |
 | **Student Name** | Low Zhen Qi | Pavithiraan |
 | **Student ID** |253UT2566Q | 1221304482 |
-| **GitHub Username** | `AndersonLQiqi` | '-' |
+| **GitHub Username** | `AndersonLQiqi` | `Pavithiraan`(https://github.com/Pavithiraan) |
 | **Faculty & University** | Faculty of Information Science and Technology (FIST), Multimedia University (MMU) |Faculty of Information Science and Technology (FIST), Multimedia University (MMU) |
 | **Topic Ownership** | Background Research (B.1), Basic Elements Code Analysis (B.2), Blazor Sample Application & Free Hosting (B.3 & B.5), Live Class Training & Assessment (B.4), and Academic Declaration (C) | Background Research (B.1), Basic Elements Code Analysis (B.2), Blazor Sample Application & Free Hosting (B.3 & B.5), Live Class Training & Assessment (B.4), and Academic Declaration (C) |
