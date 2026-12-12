@@ -22,7 +22,7 @@ To keep the report clear and readable, content is organized across six dedicated
 
 | Field | Member 1 | Member 2 |
 | :--- | :--- | :--- |
-| **Student Name** | Low Zhen Qi | Pavithiraan |
+| **Student Name** | Low Zhen Qi | Pavithiraan A/L AJayandaran |
 | **Student ID** |253UT2566Q | 1221304482 |
 | **GitHub Username** | `AndersonLQiqi` | `Pavithiraan`(https://github.com/Pavithiraan) |
 | **Faculty & University** | Faculty of Information Science and Technology (FIST), Multimedia University (MMU) |Faculty of Information Science and Technology (FIST), Multimedia University (MMU) |
